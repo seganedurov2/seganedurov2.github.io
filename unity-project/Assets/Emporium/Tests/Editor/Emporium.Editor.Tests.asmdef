@@ -1,0 +1,13 @@
+{
+  "name": "Emporium.Editor.Tests",
+  "rootNamespace": "Emporium.Editor.Tests",
+  "references": ["Emporium.Runtime"],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": []
+}
