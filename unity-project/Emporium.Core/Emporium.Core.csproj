@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Emporium.Core — чистая логика игры, порт app/src/**/*.ts.
+
+    Слой НЕ ссылается на UnityEngine: этим он собирается обычным dotnet CLI и
+    тестируется без запуска плеера. Unity подключает тот же исходник через asmdef
+    (см. Emporium.Core/Emporium.Core.asmdef) — файл проекта нужен только для
+    `dotnet build` / `dotnet test` в CI и на машине без Unity.
+  -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <!-- 9.0 = C# версия Unity 2022 LTS; Unity 6 компилирует тот же код без правок. -->
+    <LangVersion>9.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <!-- Unity 2022 LTS / Unity 6 поставляют System.Text.Json. Для сборки через
+         dotnet CLI вне Unity (CI, машина без редактора) он берётся пакетом. -->
+    <UnityBuild Condition="'$(EmporiumUnityBuild)' != 'true'">true</UnityBuild>
+    <AssemblyName>Emporium.Core</AssemblyName>
+    <RootNamespace>Emporium.Core</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="**/*.cs" Exclude="bin/**;obj/**" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(UnityBuild)' == 'true'">
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+  </ItemGroup>
+
+</Project>

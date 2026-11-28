@@ -24,7 +24,7 @@ namespace Emporium.Core.Runtime
     {
         [Header("Campaign")]
         [Tooltip("Текущее состояние кампании. Инициализируется CampaignScript.Create() при Awake, если null.")]
-        public CampaignState currentState;
+        public CampaignState currentState = new CampaignState { campaignScript = CampaignScript.Create(1) };
 
         [Header("Dependencies")]
         [Tooltip("Источник случайности (по умолчанию UnityRandom).")]
@@ -65,8 +65,6 @@ namespace Emporium.Core.Runtime
             idSource ??= new UnityIdSource();
 
             // Инициализация скрипта кампании.
-            if (currentState == null)
-                currentState = new CampaignState { campaignScript = CampaignScript.Create(1) };
             _script = currentState.campaignScript ?? CampaignScript.Create(1);
 
             Debug.Log($"[CoreBridge] Initialized. Week={currentState.week}, Funds={currentState.funds}");
