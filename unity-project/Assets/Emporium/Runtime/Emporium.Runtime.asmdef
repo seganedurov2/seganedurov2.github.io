@@ -1,0 +1,14 @@
+{
+  "name": "Emporium.Runtime",
+  "rootNamespace": "Emporium",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [
+    "Plugins/Emporium.Core.dll"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": []
+}
