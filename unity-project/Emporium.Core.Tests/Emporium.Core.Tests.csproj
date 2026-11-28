@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Тесты C#-ядра. Обычный xunit-проект: тот же набор кейсов, что в
+    app/src/shooter/career.test.ts и app/src/campaignWeek.test.ts, плюс золотые
+    фикстуры недели (этап W0/W3 плана UNITY_PORT_PLAN.md).
+
+    В Unity этот набор дублируется как NUnit + Unity Test Framework (Edit-mode);
+    исходники общие, меняется только раннер.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Emporium.Core\Emporium.Core.csproj" />
+  </ItemGroup>
+
+</Project>
