@@ -1,0 +1,79 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-expand-mode="FullWidth" editor-expand-height="FullHeight">
+    <ui:Style src="package://Emporium.Runtime/UI/USS/EmporiumTheme.uss" />
+
+    <ui:VisualElement name="EmporiumRoot" class="EmporiumPanel" p="LeftStretch TopStretch RightStretch BottomStretch">
+        <ui:VisualElement name="Header" style="flex-direction: row; justify-content: space-between; align-items: center; padding: 10; background-color: #020617; border-bottom: 1px solid #334155;">
+            <ui:Label name="PanelTitle" text="ЭМПОРИУМ — Панель управления" class="PanelTitle" />
+            <ui:Button name="CloseBtn" text="Закрыть" class="CloseButton" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="NavBar" class="ButtonBar">
+            <ui:Button name="BtnRoster" text="Ростер" class="NavButton" />
+            <ui:Button name="BtnFinances" text="Финансы" class="NavButton" />
+            <ui:Button name="BtnBuildings" text="Здания" class="NavButton" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="PanelsContainer" style="flex-direction: column; padding: 10;">
+
+            <!-- Ростер -->
+            <ui:VisualElement name="PanelRoster" class="PanelContent" style="display: flex;">
+                <ui:Label text="Ростер наёмников" class="PanelTitle" />
+                <ui:VisualElement name="RosterList" class="RosterList">
+                    <ui:VisualElement name="Entry1" class="RosterEntry">
+                        <ui:Label text="Мария Ваучер" class="RosterName" />
+                        <ui:VisualElement style="flex-direction: row; justify-content: flex-end; flex-grow: 1;">
+                            <ui:Label text="Навык 78 · Усталость 12" class="RosterStat" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="Entry2" class="RosterEntry">
+                        <ui:Label text="Елена Морозова" class="RosterName" />
+                        <ui:VisualElement style="flex-direction: row; justify-content: flex-end; flex-grow: 1;">
+                            <ui:Label text="Навык 65 · Усталость 34" class="RosterStat" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="Entry3" class="RosterEntry">
+                        <ui:Label text="София Коваль" class="RosterName" />
+                        <ui:VisualElement style="flex-direction: row; justify-content: flex-end; flex-grow: 1;">
+                            <ui:Label text="Навык 52 · Усталость 8" class="RosterStat" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- Финансы -->
+            <ui:VisualElement name="PanelFinances" class="PanelContent" style="display: none;">
+                <ui:Label text="Казна и доходы" class="PanelTitle" />
+                <ui:VisualElement class="StatRow">
+                    <ui:Label text="Казна" class="StatLabel" />
+                    <ui:Label name="FundsValue" text="0" class="StatValue" />
+                </ui:VisualElement>
+                <ui:VisualElement class="StatRow">
+                    <ui:Label text="Репутация" class="StatLabel" />
+                    <ui:Label name="RepValue" text="0" class="StatValue" />
+                </ui:VisualElement>
+                <ui:VisualElement class="StatRow">
+                    <ui:Label text="Неделя" class="StatLabel" />
+                    <ui:Label name="WeekValue" text="1" class="StatValue" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- Здания -->
+            <ui:VisualElement name="PanelBuildings" class="PanelContent" style="display: none;">
+                <ui:Label text="Здания и улучшения" class="PanelTitle" />
+                <ui:VisualElement class="StatRow">
+                    <ui:Label text="Конюшни" class="StatLabel" />
+                    <ui:Label text="Ур. 1" class="StatValue" />
+                </ui:VisualElement>
+                <ui:VisualElement class="StatRow">
+                    <ui:Label text="Гранд-трибюна" class="StatLabel" />
+                    <ui:Label text="Ур. 1" class="StatValue" />
+                </ui:VisualElement>
+                <ui:VisualElement class="StatRow">
+                    <ui:Label text="Склад" class="StatLabel" />
+                    <ui:Label text="Ур. 0" class="StatValue" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

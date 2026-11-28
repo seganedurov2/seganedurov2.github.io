@@ -1,0 +1,137 @@
+/* Emporium UI Toolkit theme — портировано из src/index.css (тёмная тема) */
+:root {
+    --unity-color-background: #020617;
+    --unity-color-foreground: #f8fafc;
+    --unity-color-card: #0f172a;
+    --unity-color-card-foreground: #f8fafc;
+    --unity-color-primary: #fbbf24;
+    --unity-color-primary-foreground: #020617;
+    --unity-color-secondary: #1e293b;
+    --unity-color-secondary-foreground: #f8fafc;
+    --unity-color-muted: #1e293b;
+    --unity-color-muted-foreground: #94a3b8;
+    --unity-color-accent: #fbbf24;
+    --unity-color-accent-foreground: #020617;
+    --unity-color-slate-50: #f8fafc;
+    --unity-color-slate-100: #f1f5f9;
+    --unity-color-slate-200: #e2e8f0;
+    --unity-color-slate-500: #64748b;
+    --unity-color-destructive: #ef4444;
+    --unity-color-destructive-foreground: #f8fafc;
+    --unity-color-border: #334155;
+    --unity-color-input: #334155;
+    --unity-color-ring: #fbbf24;
+}
+
+EmporiumPanel {
+    background-color: #020617;
+    color: #f8fafc;
+    font-size: 14;
+    unity-font: sans-serif;
+}
+
+PanelTitle {
+    font-size: 20;
+    font-weight: bold;
+    color: #fbbf24;
+    unity-text-align: left;
+    margin-bottom: 10;
+}
+
+PanelContent {
+    background-color: #0f172a;
+    color: #f8fafc;
+    padding: 10;
+    border: 1px solid #334155;
+    border-radius: 4;
+}
+
+StatRow {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 4 0;
+    color: #f8fafc;
+    font-size: 13;
+}
+
+StatLabel {
+    color: #94a3b8;
+}
+
+StatValue {
+    color: #fbbf24;
+    unity-text-align: right;
+}
+
+RosterList {
+    flex-direction: column;
+    padding: 5;
+}
+
+RosterEntry {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 6 8;
+    background-color: #1e293b;
+    color: #f8fafc;
+    margin-bottom: 4;
+    border: 1px solid #334155;
+    border-radius: 3;
+}
+
+RosterName {
+    color: #fbbf24;
+    font-weight: bold;
+}
+
+RosterStat {
+    color: #94a3b8;
+    font-size: 12;
+}
+
+ButtonBar {
+    flex-direction: row;
+    justify-content: center;
+    padding: 10;
+    background-color: #020617;
+}
+
+NavButton {
+    background-color: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 4;
+    padding: 8 16;
+    font-size: 13;
+    margin: 0 4;
+}
+
+NavButton:active {
+    background-color: #fbbf24;
+    color: #020617;
+}
+
+ActionButton {
+    background-color: #fbbf24;
+    color: #020617;
+    border: none;
+    border-radius: 4;
+    padding: 8 16;
+    font-size: 13;
+    font-weight: bold;
+    margin: 4;
+}
+
+ActionButton:active {
+    background-color: #d97706;
+}
+
+CloseButton {
+    background-color: #ef4444;
+    color: #f8fafc;
+    border: none;
+    border-radius: 4;
+    padding: 6 12;
+    font-size: 12;
+    margin: 4;
+}
